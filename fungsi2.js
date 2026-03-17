@@ -8,3 +8,6 @@ console.log(subtract(100 , 5));
 
 const multiplyNumber = (a,b) => a * b;
 console.log(multiplyNumber(100 , 100));
+
+const mathSin = (number) => Math.sin(number);
+console.log(mathSin(10));
